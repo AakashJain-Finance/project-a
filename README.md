@@ -1,49 +1,123 @@
-# Project A — Portfolio Manager Investment Framework
+# Quantamental Portfolio Research Engine (Project A)
 
 ## Overview
 
-This project simulates how a Portfolio Manager evaluates and constructs a portfolio using a structured investment framework.
+This project is a quantamental investment research system designed to simulate how a portfolio manager evaluates, ranks, and allocates capital across equities using a structured decision framework.
 
-It is NOT a trading system.
+The model combines:
+- Fundamental screening
+- Multi-factor scoring
+- Portfolio construction
+- Benchmark comparison
+- Risk-adjusted performance evaluation
 
-It is an investment decision model.
-
----
-
-## Investment Philosophy
-
-The framework combines three core drivers:
-
-- Growth (earnings expansion potential)
-- Quality (business strength and capital efficiency)
-- Momentum (market confirmation)
-
-These are weighted to reflect a balanced PM-style approach.
+The objective is not short-term price prediction, but systematic investment selection based on business quality, growth, valuation, and market confirmation.
 
 ---
 
-## Methodology
+## Investment Framework
 
-1. Define investment universe (large-cap Indian equities)
-2. Assign fundamental and behavioral scores
-3. Combine into composite investment score
-4. Rank stocks
-5. Construct top-weighted portfolio
-6. Interpret portfolio logic
+The system combines three primary investment drivers:
+
+### Growth
+Focuses on:
+- Sales growth
+- Profit growth
+- Earnings expansion potential
+
+### Quality
+Evaluates:
+- Return on Capital Employed (ROCE)
+- Operating efficiency
+- Balance sheet strength
+- Promoter ownership quality
+
+### Momentum
+Uses trend confirmation through:
+- Price relative to 200 DMA
+
+This structure reflects a portfolio management style approach balancing:
+- business fundamentals
+- capital efficiency
+- valuation discipline
+- market confirmation
+
+---
+
+## Selection Methodology
+
+Stocks are included only if they satisfy predefined quality filters:
+
+- Market Capitalization < 25,000 Cr
+- Sales Growth (3Y) > 15%
+- Profit Growth (3Y) > 25%
+- ROCE > 18%
+- Debt-to-Equity < 0.5
+- Operating Margin > 10%
+- Promoter Holding > 45%
+- Price > 200 DMA
+- PEG Ratio < 2
+
+---
+
+## Scoring Model
+
+Each stock receives a composite score based on:
+
+- Growth factors
+- Profitability metrics
+- Margin profile
+- Ownership quality
+- Valuation efficiency
+
+Higher scores indicate stronger overall investment quality.
+
+---
+
+## Portfolio Construction
+
+The system:
+1. Ranks all screened companies
+2. Selects top-scoring stocks
+3. Assigns conviction-weighted portfolio allocations
+4. Compares portfolio behavior against benchmark returns
+
+Performance metrics include:
+- CAGR
+- Sharpe Ratio
+- Relative benchmark performance
 
 ---
 
 ## Output
 
-- Ranked stocks
-- Portfolio allocation
-- Investment rationale
+The dashboard provides:
+- Ranked investment universe
+- Portfolio weights
+- Benchmark comparison
+- Risk-adjusted performance metrics
+- Transparent scoring logic
 
 ---
 
-## Purpose
+## Objective
 
-This project demonstrates structured investment thinking suitable for:
-- Equity Research roles
-- Quantamental Research roles
-- Portfolio Management track preparation
+This project was built to demonstrate:
+- Quantamental research thinking
+- Portfolio construction logic
+- Investment decision system design
+- Structured equity research workflows
+
+Relevant for:
+- Equity Research
+- Quantamental Research
+- Portfolio Management track roles
+
+---
+
+## Tech Stack
+
+- Python
+- Streamlit
+- Pandas
+- NumPy
